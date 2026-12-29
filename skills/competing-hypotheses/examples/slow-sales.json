@@ -1,0 +1,19 @@
+{"tier": 2,
+ "hypotheses": {
+  "DATA": {"label": "the report is wrong, sales are normal"},
+  "PRICE": {"label": "priced above the market"},
+  "FOUND": {"label": "buyers never see the listing"},
+  "DEMAND": {"label": "few people want this item"}},
+ "questions": [
+  {"id": "D1", "text": "Does the sales system of record show the same drop as the report?", "answer": "yes",
+   "marks": {"yes": {"DATA": -2}, "no": {"DATA": 2, "PRICE": -1, "FOUND": -1, "DEMAND": -1}}},
+  {"id": "F1", "text": "Did listing views fall over the same period?", "answer": "yes",
+   "marks": {"yes": {"FOUND": 1, "PRICE": -1}, "no": {"FOUND": -2}}},
+  {"id": "F2", "text": "Is the item missing from a channel it used to be on?", "answer": "yes",
+   "marks": {"yes": {"FOUND": 1, "DEMAND": -1}, "no": {"FOUND": -1}}},
+  {"id": "P1", "text": "Is our price above the middle of recent sold prices?", "answer": "no",
+   "marks": {"yes": {"PRICE": 1}, "no": {"PRICE": -2}}},
+  {"id": "P2", "text": "Do people view it and leave without asking or offering?", "answer": null,
+   "marks": {"yes": {"PRICE": 1, "FOUND": -1}, "no": {"PRICE": -1}}},
+  {"id": "M1", "text": "Are comparable items from other sellers still selling?", "answer": "yes",
+   "marks": {"yes": {"DEMAND": -2}, "no": {"DEMAND": 2}}}]}

@@ -16,7 +16,7 @@ Adapted from Richards Heuer's *Psychology of Intelligence Analysis* (CIA Center 
 Claude Code, for every project on this machine:
 
 ```bash
-git clone https://github.com/OWNER/competing-hypotheses-skill.git
+git clone https://github.com/Strike-Force-Agency/competing-hypotheses-skill.git
 ```
 
 ```bash
